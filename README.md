@@ -1,4 +1,4 @@
-# Fantastic Potato
+# Photo Print Layout
 
 A small frontend practice project built with HTML, CSS, and JavaScript.
 
