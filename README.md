@@ -1,4 +1,4 @@
-# Photo Print Layout
+# Photo Print Sheet
 
 A small frontend practice project built with HTML, CSS, and JavaScript.
 
